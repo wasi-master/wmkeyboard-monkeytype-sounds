@@ -15,6 +15,7 @@ import argparse
 import json
 import sys
 import zipfile
+from urllib.parse import quote
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -27,6 +28,16 @@ UPSTREAM = ROOT / "UPSTREAM.json"
 
 REPO_URL = "https://github.com/wasi-master/wmkeyboard-monkeytype-sounds"
 
+# The docs site's /open/ page. WM Keyboard claims it as an App Link, so on a
+# phone with the app a link to it opens the repository or the pack in the app;
+# anywhere else the page loads and offers an "Open in WM Keyboard" button.
+OPEN_PAGE = "https://wmkeyboard.app/open/"
+
+
+def open_link(addon_id: str | None = None) -> str:
+    link = f"{OPEN_PAGE}?repo={quote(REPO_URL, safe='')}"
+    return link if addon_id is None else f"{link}&id={quote(addon_id, safe='')}"
+
 PROLOGUE = """\
 # Monkeytype Key Sounds for WM Keyboard
 
@@ -35,13 +46,15 @@ PROLOGUE = """\
 press, the way monkeytype plays them, and on the switch packs a second one when
 you lift your finger, the way the keyboards they were recorded from do.
 
-Add this repository in **WM Keyboard → Add-ons → Add repository**:
+<a href="{open_repo}"><img src="https://wmkeyboard.app/badges/add-repository.png" alt="Add repository to WM Keyboard" height="72"></a>
+
+WM Keyboard lists this repository under **Settings → Addons** on its own. You
+only need the badge if you removed it. Its address, for pasting into
+**Add repository**:
 
 ```
 {repo_url}
 ```
-
-It also ships pre-added, so there is a good chance it is already there.
 
 ## Why a pack and not {count} key sounds
 
@@ -196,18 +209,19 @@ def build() -> str:
         key_up = "yes" if pack.get("release") else "—"
         rows.append(
             f"| [{entry['name']}](previews/{addon_id}.png) | {family} | "
-            f"{count} | {key_up} | {size_of(entry)} | `{addon_id}` |",
+            f"{count} | {key_up} | {size_of(entry)} | `{addon_id}` | [Open]({open_link(addon_id)}) |",
         )
 
     parts = [
-        PROLOGUE.format(repo_url=REPO_URL, count=len(entries)),
+        PROLOGUE.format(repo_url=REPO_URL, open_repo=open_link(), count=len(entries)),
         "",
         f"## The {len(entries)} packs",
         "",
-        f"{total_recordings} recordings in total. Click a name for its waveform card.",
+        f"{total_recordings} recordings in total. Click a name for its waveform card;"
+        " on a phone with WM Keyboard, **Open** goes straight to the pack's page in the app.",
         "",
-        "| Pack | Family | Recordings | Key-up | Size | Id |",
-        "| --- | --- | --: | :-: | --: | --- |",
+        "| Pack | Family | Recordings | Key-up | Size | Id | Open in app |",
+        "| --- | --- | --: | :-: | --: | --- | --- |",
         *rows,
         "",
         "### Not here",

@@ -5,13 +5,15 @@
 press, the way monkeytype plays them, and on the switch packs a second one when
 you lift your finger, the way the keyboards they were recorded from do.
 
-Add this repository in **WM Keyboard → Add-ons → Add repository**:
+<a href="https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds"><img src="https://wmkeyboard.app/badges/add-repository.png" alt="Add repository to WM Keyboard" height="72"></a>
+
+WM Keyboard lists this repository under **Settings → Addons** on its own. You
+only need the badge if you removed it. Its address, for pasting into
+**Add repository**:
 
 ```
 https://github.com/wasi-master/wmkeyboard-monkeytype-sounds
 ```
-
-It also ships pre-added, so there is a good chance it is already there.
 
 ## Why a pack and not 26 key sounds
 
@@ -95,36 +97,36 @@ too.
 
 ## The 26 packs
 
-145 recordings in total. Click a name for its waveform card.
+145 recordings in total. Click a name for its waveform card; on a phone with WM Keyboard, **Open** goes straight to the pack's page in the app.
 
-| Pack | Family | Recordings | Key-up | Size | Id |
-| --- | --- | --: | :-: | --: | --- |
-| [Click](previews/click.png) | Interface | 3 | — | 6 KiB | `click` |
-| [Beep](previews/beep.png) | Interface | 3 | — | 10 KiB | `beep` |
-| [Pop](previews/pop.png) | Interface | 3 | — | 11 KiB | `pop` |
-| [NK Creams](previews/nk-creams.png) | Mechanical switch | 6 | yes | 61 KiB | `nk-creams` |
-| [Typewriter](previews/typewriter.png) | Keyboard | 6 | yes | 110 KiB | `typewriter` |
-| [Osu](previews/osu.png) | Game | 3 | — | 28 KiB | `osu` |
-| [Hitmarker](previews/hitmarker.png) | Game | 3 | — | 15 KiB | `hitmarker` |
-| [Fist Fight](previews/fist-fight.png) | Novelty | 8 | — | 117 KiB | `fist-fight` |
-| [Rubber Keys](previews/rubber-keys.png) | Keyboard | 5 | — | 56 KiB | `rubber-keys` |
-| [Fart](previews/fart.png) | Novelty | 8 | — | 62 KiB | `fart` |
-| [Akko Lavenders](previews/akko-lavenders.png) | Mechanical switch | 10 | yes | 98 KiB | `akko-lavenders` |
-| [CherryMX Black ABS](previews/cherrymx-black-abs.png) | Mechanical switch | 9 | yes | 120 KiB | `cherrymx-black-abs` |
-| [CherryMX Black PBT](previews/cherrymx-black-pbt.png) | Mechanical switch | 10 | yes | 93 KiB | `cherrymx-black-pbt` |
-| [CherryMX Blue ABS](previews/cherrymx-blue-abs.png) | Mechanical switch | 10 | yes | 135 KiB | `cherrymx-blue-abs` |
-| [CherryMX Blue PBT](previews/cherrymx-blue-pbt.png) | Mechanical switch | 9 | yes | 126 KiB | `cherrymx-blue-pbt` |
-| [CherryMX Brown PBT](previews/cherrymx-brown-pbt.png) | Mechanical switch | 9 | yes | 105 KiB | `cherrymx-brown-pbt` |
-| [Kalih Box White](previews/kalih-box-white.png) | Mechanical switch | 10 | yes | 166 KiB | `kalih-box-white` |
-| [Razer Green](previews/razer-green.png) | Mechanical switch | 9 | yes | 147 KiB | `razer-green` |
-| [Tealios V2](previews/tealios-v2.png) | Mechanical switch | 7 | yes | 87 KiB | `tealios-v2` |
-| [Trust GXT](previews/trust-gxt.png) | Keyboard | 7 | yes | 140 KiB | `trust-gxt` |
-| [Error: Damage](previews/error-damage.png) | Alert | 1 | — | 5 KiB | `error-damage` |
-| [Error: Triangle](previews/error-triangle.png) | Alert | 1 | — | 13 KiB | `error-triangle` |
-| [Error: Square](previews/error-square.png) | Alert | 1 | — | 10 KiB | `error-square` |
-| [Error: Missed Punch](previews/error-missed-punch.png) | Novelty | 2 | — | 30 KiB | `error-missed-punch` |
-| [Fart Reverb](previews/fart-reverb.png) | Novelty | 1 | — | 78 KiB | `fart-reverb` |
-| [Time Warning](previews/time-warning.png) | Alert | 1 | — | 76 KiB | `time-warning` |
+| Pack | Family | Recordings | Key-up | Size | Id | Open in app |
+| --- | --- | --: | :-: | --: | --- | --- |
+| [Click](previews/click.png) | Interface | 3 | — | 6 KiB | `click` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=click) |
+| [Beep](previews/beep.png) | Interface | 3 | — | 10 KiB | `beep` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=beep) |
+| [Pop](previews/pop.png) | Interface | 3 | — | 11 KiB | `pop` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=pop) |
+| [NK Creams](previews/nk-creams.png) | Mechanical switch | 6 | yes | 61 KiB | `nk-creams` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=nk-creams) |
+| [Typewriter](previews/typewriter.png) | Keyboard | 6 | yes | 110 KiB | `typewriter` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=typewriter) |
+| [Osu](previews/osu.png) | Game | 3 | — | 28 KiB | `osu` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=osu) |
+| [Hitmarker](previews/hitmarker.png) | Game | 3 | — | 15 KiB | `hitmarker` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=hitmarker) |
+| [Fist Fight](previews/fist-fight.png) | Novelty | 8 | — | 117 KiB | `fist-fight` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=fist-fight) |
+| [Rubber Keys](previews/rubber-keys.png) | Keyboard | 5 | — | 56 KiB | `rubber-keys` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=rubber-keys) |
+| [Fart](previews/fart.png) | Novelty | 8 | — | 62 KiB | `fart` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=fart) |
+| [Akko Lavenders](previews/akko-lavenders.png) | Mechanical switch | 10 | yes | 98 KiB | `akko-lavenders` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=akko-lavenders) |
+| [CherryMX Black ABS](previews/cherrymx-black-abs.png) | Mechanical switch | 9 | yes | 120 KiB | `cherrymx-black-abs` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=cherrymx-black-abs) |
+| [CherryMX Black PBT](previews/cherrymx-black-pbt.png) | Mechanical switch | 10 | yes | 93 KiB | `cherrymx-black-pbt` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=cherrymx-black-pbt) |
+| [CherryMX Blue ABS](previews/cherrymx-blue-abs.png) | Mechanical switch | 10 | yes | 135 KiB | `cherrymx-blue-abs` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=cherrymx-blue-abs) |
+| [CherryMX Blue PBT](previews/cherrymx-blue-pbt.png) | Mechanical switch | 9 | yes | 126 KiB | `cherrymx-blue-pbt` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=cherrymx-blue-pbt) |
+| [CherryMX Brown PBT](previews/cherrymx-brown-pbt.png) | Mechanical switch | 9 | yes | 105 KiB | `cherrymx-brown-pbt` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=cherrymx-brown-pbt) |
+| [Kalih Box White](previews/kalih-box-white.png) | Mechanical switch | 10 | yes | 166 KiB | `kalih-box-white` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=kalih-box-white) |
+| [Razer Green](previews/razer-green.png) | Mechanical switch | 9 | yes | 147 KiB | `razer-green` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=razer-green) |
+| [Tealios V2](previews/tealios-v2.png) | Mechanical switch | 7 | yes | 87 KiB | `tealios-v2` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=tealios-v2) |
+| [Trust GXT](previews/trust-gxt.png) | Keyboard | 7 | yes | 140 KiB | `trust-gxt` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=trust-gxt) |
+| [Error: Damage](previews/error-damage.png) | Alert | 1 | — | 5 KiB | `error-damage` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=error-damage) |
+| [Error: Triangle](previews/error-triangle.png) | Alert | 1 | — | 13 KiB | `error-triangle` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=error-triangle) |
+| [Error: Square](previews/error-square.png) | Alert | 1 | — | 10 KiB | `error-square` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=error-square) |
+| [Error: Missed Punch](previews/error-missed-punch.png) | Novelty | 2 | — | 30 KiB | `error-missed-punch` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=error-missed-punch) |
+| [Fart Reverb](previews/fart-reverb.png) | Novelty | 1 | — | 78 KiB | `fart-reverb` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=fart-reverb) |
+| [Time Warning](previews/time-warning.png) | Alert | 1 | — | 76 KiB | `time-warning` | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-monkeytype-sounds&id=time-warning) |
 
 ### Not here
 
